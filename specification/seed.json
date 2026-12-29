@@ -1,0 +1,558 @@
+{
+  "schema_version": "0.2",
+  "workspace": {
+    "id": "otu-private",
+    "name": "Observatory private pilot"
+  },
+  "actors": [
+    {
+      "id": "human-originator",
+      "kind": "human",
+      "label": "Original human contributor (identity unconfirmed)"
+    },
+    {
+      "id": "computational-assistant",
+      "kind": "computational",
+      "label": "ChatGPT computational assistance"
+    }
+  ],
+  "objects": [
+    {
+      "id": "OBS-0001",
+      "kind": "question",
+      "revision": {
+        "id": "OBS-0001-v1",
+        "version": 1,
+        "actor_id": "computational-assistant",
+        "recorded_date": "2026-12-06",
+        "body": {
+          "title": "Geometrically constrained entropy",
+          "original_paraphrase": "Association between Moser circle, entropy, equilibrium and the organization of life.",
+          "question": "When do geometrical and combinatorial constraints change informational entropy, and when is this predictive of organization or viability?",
+          "lifecycle": "investigating",
+          "visibility": "private",
+          "novelty": "search_incomplete",
+          "closure_reason": null,
+          "limitations": "Static geometry; no physical or biological measurements."
+        }
+      }
+    },
+    {
+      "id": "UNK-001",
+      "kind": "unknown",
+      "revision": {
+        "id": "UNK-001-v1",
+        "version": 1,
+        "actor_id": "computational-assistant",
+        "recorded_date": "2026-12-06",
+        "body": {
+          "title": "Predictive value beyond state count and entropy",
+          "resolution_criterion": "Operationalize viability and test incremental predictive value against baselines on held-out perturbations.",
+          "status": "open"
+        }
+      }
+    },
+    {
+      "id": "CL-001",
+      "kind": "claim",
+      "revision": {
+        "id": "CL-001-v1",
+        "version": 1,
+        "actor_id": "computational-assistant",
+        "recorded_date": "2026-12-06",
+        "body": {
+          "text": "For n points in general position, maximal region count R=1+C(n,2)+C(n,4).",
+          "kind": "established_result",
+          "evidence_status": "supported",
+          "novelty": "not_assessed",
+          "basis": "Classical combinatorial result."
+        }
+      }
+    },
+    {
+      "id": "CL-002",
+      "kind": "claim",
+      "revision": {
+        "id": "CL-002-v1",
+        "version": 1,
+        "actor_id": "computational-assistant",
+        "recorded_date": "2026-12-06",
+        "body": {
+          "text": "With fixed R, region-label entropy may differ when area-weighted probabilities differ.",
+          "kind": "derived_result",
+          "evidence_status": "supported",
+          "novelty": "precedent_found",
+          "basis": "Shannon entropy and imported illustrative experiment."
+        }
+      }
+    },
+    {
+      "id": "CL-003",
+      "kind": "claim",
+      "revision": {
+        "id": "CL-003-v1",
+        "version": 1,
+        "actor_id": "computational-assistant",
+        "recorded_date": "2026-12-06",
+        "body": {
+          "text": "Geometric constraints may improve prediction of dynamical viability beyond standard metrics.",
+          "kind": "hypothesis",
+          "evidence_status": "unassessed",
+          "novelty": "search_incomplete",
+          "basis": "Exploratory question; no test yet."
+        }
+      }
+    },
+    {
+      "id": "CL-004",
+      "kind": "claim",
+      "revision": {
+        "id": "CL-004-v1",
+        "version": 1,
+        "actor_id": "computational-assistant",
+        "recorded_date": "2026-12-06",
+        "body": {
+          "text": "Moser region count matches the binomial expression in a Sauer–Shelah bound for m=n-1,d=4; this does not establish a VC dimension for the circle.",
+          "kind": "derived_result",
+          "evidence_status": "unassessed",
+          "novelty": "not_assessed",
+          "basis": "Algebraic identity; literature lead not independently inspected for this seed."
+        }
+      }
+    },
+    {
+      "id": "HYP-001",
+      "kind": "hypothesis",
+      "revision": {
+        "id": "HYP-001-v1",
+        "version": 1,
+        "actor_id": "computational-assistant",
+        "recorded_date": "2026-12-06",
+        "body": {
+          "text": "Under uniform spatial sampling, clustered versus dispersed points can produce different area-weighted entropy at equal R.",
+          "alternative": "No entropy difference in the sampled configurations.",
+          "rejection_criterion": "No observed difference under specified configurations; illustrative not a universal statistical test.",
+          "status": "exploratory",
+          "preregistered": false
+        }
+      }
+    },
+    {
+      "id": "EXP-001",
+      "kind": "experiment",
+      "revision": {
+        "id": "EXP-001-v1",
+        "version": 1,
+        "actor_id": "computational-assistant",
+        "recorded_date": "2026-12-06",
+        "body": {
+          "title": "Static Moser partitions",
+          "protocol": "n=2..10; dispersed/clustered; seeds 11,29,47; 2048-sided disk approximation.",
+          "outcome": "area-weighted Shannon entropy (bits)",
+          "controls": "same n and region count",
+          "decision_rule": "Check conservation of area, expected region count, H<=log2 R; descriptive comparison.",
+          "preregistered": false
+        }
+      }
+    },
+    {
+      "id": "RUN-001",
+      "kind": "run",
+      "revision": {
+        "id": "RUN-001-v1",
+        "version": 1,
+        "actor_id": "computational-assistant",
+        "recorded_date": "2026-12-06",
+        "body": {
+          "status": "imported",
+          "independent_replication": false,
+          "environment": "Python + Shapely; exact original version not recorded",
+          "cases": 54,
+          "execution_date": "2026-12-06",
+          "limitations": "Three seeds per condition, no convergence study."
+        }
+      }
+    },
+    {
+      "id": "RES-001",
+      "kind": "result",
+      "revision": {
+        "id": "RES-001-v1",
+        "version": 1,
+        "actor_id": "computational-assistant",
+        "recorded_date": "2026-12-06",
+        "body": {
+          "summary": "54 cases passed original checks; at n=6, means 4.7954 and 0.0661 bits; at n=10, 7.5153 and 0.0954 bits.",
+          "interpretation": "Illustrates known entropy properties; no novel physical finding.",
+          "limitations": "No time dynamics, energy, viability or statistical inference."
+        }
+      }
+    },
+    {
+      "id": "EV-001",
+      "kind": "evidence",
+      "revision": {
+        "id": "EV-001-v1",
+        "version": 1,
+        "actor_id": "computational-assistant",
+        "recorded_date": "2026-12-06",
+        "body": {
+          "type": "imported_computational_result",
+          "verification": "unverified",
+          "scope": "Descriptive pilot; original run reported, independent replication absent."
+        }
+      }
+    },
+    {
+      "id": "ART-001",
+      "kind": "artifact",
+      "revision": {
+        "id": "ART-001-v1",
+        "version": 1,
+        "actor_id": "computational-assistant",
+        "recorded_date": "2026-12-06",
+        "body": {
+          "path": "pilot/README.md",
+          "sha256": "40f70258f3b468a02d14c0f8f33999b167ca02967766d7b587bb760856521720",
+          "rights": "unspecified",
+          "visibility": "private"
+        }
+      }
+    },
+    {
+      "id": "ART-002",
+      "kind": "artifact",
+      "revision": {
+        "id": "ART-002-v1",
+        "version": 1,
+        "actor_id": "computational-assistant",
+        "recorded_date": "2026-12-06",
+        "body": {
+          "path": "pilot/experiment.py",
+          "sha256": "3cd205bd393896de055a497e09f1a2ae5b90266c9cd6220626191d4d790606f0",
+          "rights": "unspecified",
+          "visibility": "private"
+        }
+      }
+    },
+    {
+      "id": "ART-003",
+      "kind": "artifact",
+      "revision": {
+        "id": "ART-003-v1",
+        "version": 1,
+        "actor_id": "computational-assistant",
+        "recorded_date": "2026-12-06",
+        "body": {
+          "path": "pilot/requirements.txt",
+          "sha256": "a9da53f34af90c2cc5b9ee96f0ef865935582d869aba11fb0eeb105cb01d6e63",
+          "rights": "unspecified",
+          "visibility": "private"
+        }
+      }
+    },
+    {
+      "id": "ART-004",
+      "kind": "artifact",
+      "revision": {
+        "id": "ART-004-v1",
+        "version": 1,
+        "actor_id": "computational-assistant",
+        "recorded_date": "2026-12-06",
+        "body": {
+          "path": "pilot/results.csv",
+          "sha256": "a63aa5efd745039483ad9f88df98955ba01d8f5785fad197b1e1fa8133424dda",
+          "rights": "unspecified",
+          "visibility": "private"
+        }
+      }
+    },
+    {
+      "id": "SRC-001",
+      "kind": "source",
+      "revision": {
+        "id": "SRC-001-v1",
+        "version": 1,
+        "actor_id": "computational-assistant",
+        "recorded_date": "2026-12-06",
+        "body": {
+          "title": "Geometric Partition Entropy",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9601703/",
+          "verification": "unverified",
+          "note": "Lead retained from exploratory pilot; not a systematic search."
+        }
+      }
+    },
+    {
+      "id": "SRC-002",
+      "kind": "source",
+      "revision": {
+        "id": "SRC-002-v1",
+        "version": 1,
+        "actor_id": "computational-assistant",
+        "recorded_date": "2026-12-06",
+        "body": {
+          "title": "VC growth functions",
+          "url": "https://www.cs.ubc.ca/~dsuth/532D/26w1/notes/html/chap_vc.html",
+          "verification": "unverified",
+          "note": "Lead retained from exploratory pilot; not a systematic search."
+        }
+      }
+    },
+    {
+      "id": "SRC-003",
+      "kind": "source",
+      "revision": {
+        "id": "SRC-003-v1",
+        "version": 1,
+        "actor_id": "computational-assistant",
+        "recorded_date": "2026-12-06",
+        "body": {
+          "title": "Complexity of null dynamical systems",
+          "url": "https://arxiv.org/abs/2310.05353",
+          "verification": "unverified",
+          "note": "Lead retained from exploratory pilot; not a systematic search."
+        }
+      }
+    },
+    {
+      "id": "CON-001",
+      "kind": "contribution",
+      "revision": {
+        "id": "CON-001-v1",
+        "version": 1,
+        "actor_id": "computational-assistant",
+        "recorded_date": "2026-12-06",
+        "body": {
+          "contributor_id": "human-originator",
+          "role": "original_question",
+          "description": "Initial association between Moser, entropy, equilibrium and life; subsequent question about information entropy.",
+          "attribution_status": "proposed",
+          "publication_consent": "not_granted",
+          "origin": "Conversation dated 2026-12-06; paraphrased; exact timestamp unavailable."
+        }
+      }
+    },
+    {
+      "id": "CON-002",
+      "kind": "contribution",
+      "revision": {
+        "id": "CON-002-v1",
+        "version": 1,
+        "actor_id": "computational-assistant",
+        "recorded_date": "2026-12-06",
+        "body": {
+          "contributor_id": "computational-assistant",
+          "role": "derivation_and_methodology",
+          "description": "Formalizations, suggested precedents, pilot experiment and implementation handoff.",
+          "attribution_status": "proposed",
+          "publication_consent": "not_granted",
+          "origin": "Conversation dated 2026-12-06; paraphrased; exact timestamp unavailable."
+        }
+      }
+    },
+    {
+      "id": "REV-001",
+      "kind": "review",
+      "revision": {
+        "id": "REV-001-v1",
+        "version": 1,
+        "actor_id": "computational-assistant",
+        "recorded_date": "2026-12-06",
+        "body": {
+          "status": "open",
+          "review_type": "self_critique_not_independent",
+          "severity": "major",
+          "objection": "Static entropy is not thermodynamic entropy or a viability measure; novelty unverified.",
+          "disposition": "Require independent review and dynamic baseline comparison."
+        }
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-001",
+      "from_revision": "OBS-0001-v1",
+      "predicate": "contains",
+      "to_revision": "UNK-001-v1",
+      "actor_id": "computational-assistant",
+      "recorded_date": "2026-12-06"
+    },
+    {
+      "id": "rel-002",
+      "from_revision": "OBS-0001-v1",
+      "predicate": "contains",
+      "to_revision": "CL-001-v1",
+      "actor_id": "computational-assistant",
+      "recorded_date": "2026-12-06"
+    },
+    {
+      "id": "rel-003",
+      "from_revision": "OBS-0001-v1",
+      "predicate": "contains",
+      "to_revision": "CL-002-v1",
+      "actor_id": "computational-assistant",
+      "recorded_date": "2026-12-06"
+    },
+    {
+      "id": "rel-004",
+      "from_revision": "OBS-0001-v1",
+      "predicate": "contains",
+      "to_revision": "CL-003-v1",
+      "actor_id": "computational-assistant",
+      "recorded_date": "2026-12-06"
+    },
+    {
+      "id": "rel-005",
+      "from_revision": "OBS-0001-v1",
+      "predicate": "contains",
+      "to_revision": "CL-004-v1",
+      "actor_id": "computational-assistant",
+      "recorded_date": "2026-12-06"
+    },
+    {
+      "id": "rel-006",
+      "from_revision": "HYP-001-v1",
+      "predicate": "tests",
+      "to_revision": "CL-002-v1",
+      "actor_id": "computational-assistant",
+      "recorded_date": "2026-12-06"
+    },
+    {
+      "id": "rel-007",
+      "from_revision": "OBS-0001-v1",
+      "predicate": "contains",
+      "to_revision": "HYP-001-v1",
+      "actor_id": "computational-assistant",
+      "recorded_date": "2026-12-06"
+    },
+    {
+      "id": "rel-008",
+      "from_revision": "EXP-001-v1",
+      "predicate": "tests",
+      "to_revision": "HYP-001-v1",
+      "actor_id": "computational-assistant",
+      "recorded_date": "2026-12-06"
+    },
+    {
+      "id": "rel-009",
+      "from_revision": "OBS-0001-v1",
+      "predicate": "contains",
+      "to_revision": "EXP-001-v1",
+      "actor_id": "computational-assistant",
+      "recorded_date": "2026-12-06"
+    },
+    {
+      "id": "rel-010",
+      "from_revision": "RUN-001-v1",
+      "predicate": "instantiates",
+      "to_revision": "EXP-001-v1",
+      "actor_id": "computational-assistant",
+      "recorded_date": "2026-12-06"
+    },
+    {
+      "id": "rel-011",
+      "from_revision": "RUN-001-v1",
+      "predicate": "produces",
+      "to_revision": "RES-001-v1",
+      "actor_id": "computational-assistant",
+      "recorded_date": "2026-12-06"
+    },
+    {
+      "id": "rel-012",
+      "from_revision": "EV-001-v1",
+      "predicate": "derives_from",
+      "to_revision": "RES-001-v1",
+      "actor_id": "computational-assistant",
+      "recorded_date": "2026-12-06"
+    },
+    {
+      "id": "rel-013",
+      "from_revision": "EV-001-v1",
+      "predicate": "supports",
+      "to_revision": "CL-002-v1",
+      "actor_id": "computational-assistant",
+      "recorded_date": "2026-12-06"
+    },
+    {
+      "id": "rel-014",
+      "from_revision": "ART-001-v1",
+      "predicate": "documents",
+      "to_revision": "RUN-001-v1",
+      "actor_id": "computational-assistant",
+      "recorded_date": "2026-12-06"
+    },
+    {
+      "id": "rel-015",
+      "from_revision": "ART-002-v1",
+      "predicate": "documents",
+      "to_revision": "RUN-001-v1",
+      "actor_id": "computational-assistant",
+      "recorded_date": "2026-12-06"
+    },
+    {
+      "id": "rel-016",
+      "from_revision": "ART-003-v1",
+      "predicate": "documents",
+      "to_revision": "RUN-001-v1",
+      "actor_id": "computational-assistant",
+      "recorded_date": "2026-12-06"
+    },
+    {
+      "id": "rel-017",
+      "from_revision": "ART-004-v1",
+      "predicate": "documents",
+      "to_revision": "RUN-001-v1",
+      "actor_id": "computational-assistant",
+      "recorded_date": "2026-12-06"
+    },
+    {
+      "id": "rel-018",
+      "from_revision": "OBS-0001-v1",
+      "predicate": "cites",
+      "to_revision": "SRC-001-v1",
+      "actor_id": "computational-assistant",
+      "recorded_date": "2026-12-06"
+    },
+    {
+      "id": "rel-019",
+      "from_revision": "OBS-0001-v1",
+      "predicate": "cites",
+      "to_revision": "SRC-002-v1",
+      "actor_id": "computational-assistant",
+      "recorded_date": "2026-12-06"
+    },
+    {
+      "id": "rel-020",
+      "from_revision": "OBS-0001-v1",
+      "predicate": "cites",
+      "to_revision": "SRC-003-v1",
+      "actor_id": "computational-assistant",
+      "recorded_date": "2026-12-06"
+    },
+    {
+      "id": "rel-021",
+      "from_revision": "CON-001-v1",
+      "predicate": "attributes",
+      "to_revision": "OBS-0001-v1",
+      "actor_id": "computational-assistant",
+      "recorded_date": "2026-12-06"
+    },
+    {
+      "id": "rel-022",
+      "from_revision": "CON-002-v1",
+      "predicate": "attributes",
+      "to_revision": "OBS-0001-v1",
+      "actor_id": "computational-assistant",
+      "recorded_date": "2026-12-06"
+    },
+    {
+      "id": "rel-023",
+      "from_revision": "REV-001-v1",
+      "predicate": "reviews",
+      "to_revision": "CL-003-v1",
+      "actor_id": "computational-assistant",
+      "recorded_date": "2026-12-06"
+    }
+  ]
+}

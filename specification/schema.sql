@@ -1,0 +1,12 @@
+-- SQLite reference schema; production authorization and typed JSON validation required.
+PRAGMA foreign_keys=ON;
+CREATE TABLE workspace(id TEXT PRIMARY KEY, name TEXT NOT NULL);
+CREATE TABLE actor(id TEXT PRIMARY KEY, kind TEXT NOT NULL CHECK(kind IN ('human','organization','computational')), label TEXT NOT NULL);
+CREATE TABLE membership(workspace_id TEXT REFERENCES workspace(id), actor_id TEXT REFERENCES actor(id), role TEXT CHECK(role IN ('owner','editor','reviewer','viewer')), PRIMARY KEY(workspace_id,actor_id));
+CREATE TABLE object(id TEXT PRIMARY KEY, workspace_id TEXT NOT NULL REFERENCES workspace(id), kind TEXT NOT NULL CHECK(kind IN ('question','unknown','claim','hypothesis','source','evidence','experiment','run','result','artifact','review','contribution','consent')), UNIQUE(workspace_id,id));
+CREATE TABLE revision(id TEXT PRIMARY KEY, workspace_id TEXT NOT NULL, object_id TEXT NOT NULL, version INTEGER NOT NULL CHECK(version>0), actor_id TEXT NOT NULL REFERENCES actor(id), recorded_date TEXT NOT NULL, body TEXT NOT NULL CHECK(json_valid(body)), FOREIGN KEY(workspace_id,object_id) REFERENCES object(workspace_id,id), UNIQUE(object_id,version), UNIQUE(workspace_id,id));
+CREATE TABLE relation(id TEXT PRIMARY KEY, workspace_id TEXT NOT NULL, from_revision TEXT NOT NULL, predicate TEXT NOT NULL CHECK(predicate IN ('contains','depends_on','overlaps','contradicts','derives_from','supports','challenges','contextualizes','tests','instantiates','produces','documents','attributes','reviews','cites','supersedes')), to_revision TEXT NOT NULL, actor_id TEXT NOT NULL REFERENCES actor(id), recorded_date TEXT NOT NULL, FOREIGN KEY(workspace_id,from_revision) REFERENCES revision(workspace_id,id), FOREIGN KEY(workspace_id,to_revision) REFERENCES revision(workspace_id,id), CHECK(from_revision<>to_revision), UNIQUE(workspace_id,from_revision,predicate,to_revision));
+CREATE TABLE audit_event(id TEXT PRIMARY KEY, workspace_id TEXT NOT NULL REFERENCES workspace(id), actor_id TEXT NOT NULL REFERENCES actor(id), event_type TEXT NOT NULL, target_id TEXT NOT NULL, recorded_date TEXT NOT NULL, metadata TEXT NOT NULL CHECK(json_valid(metadata)));
+CREATE VIEW current_revision AS SELECT r.* FROM revision r WHERE version=(SELECT MAX(version) FROM revision WHERE object_id=r.object_id);
+-- Ordinary edits append revisions. Lawful deletion must be a separate privileged procedure.
+CREATE TRIGGER revision_no_update BEFORE UPDATE ON revision BEGIN SELECT RAISE(ABORT,'append a revision instead'); END;
