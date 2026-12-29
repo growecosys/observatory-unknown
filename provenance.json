@@ -1,0 +1,214 @@
+{
+  "project": "appgprj_6b1521cf025c8191a9ca66d68b6f7a8c",
+  "version": 1,
+  "commit": "1aaaa3d02fbb417512ec752429d70b674afcf2b4",
+  "tree": "c9aec1215627318cf477a19861e5d3887a08ef08",
+  "hosting": "cloudflare",
+  "access": "custom",
+  "files": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "original": "b407258e95b938f944b589832e0ff16aa1438035",
+      "portable": "b407258e95b938f944b589832e0ff16aa1438035"
+    },
+    {
+      "path": ".openai/hosting.json",
+      "mode": "100644",
+      "original": "66e732c000bab77106b2bce46f06d99384251527",
+      "portable": "8607ad7da52b32ebe2c0bdde90ccd435a3ce7187"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "original": "298ccac8285eb0dcd6433d343a8330210e7e18e2",
+      "portable": "298ccac8285eb0dcd6433d343a8330210e7e18e2"
+    },
+    {
+      "path": "VERIFICATION.md",
+      "mode": "100644",
+      "original": "880e1028131d38274839c279be68d029fc1e13cf",
+      "portable": "880e1028131d38274839c279be68d029fc1e13cf"
+    },
+    {
+      "path": "build.mjs",
+      "mode": "100644",
+      "original": "74af22a5564d7647807477c1cdac37bcafe70498",
+      "portable": "74af22a5564d7647807477c1cdac37bcafe70498"
+    },
+    {
+      "path": "drizzle/0001_workspace.sql",
+      "mode": "100644",
+      "original": "1e970aa483eea51203be5e8c5e3cde68e5ab9312",
+      "portable": "1e970aa483eea51203be5e8c5e3cde68e5ab9312"
+    },
+    {
+      "path": "local-db.mjs",
+      "mode": "100644",
+      "original": "ac3fd0293219d76813a8e260af71b7e567d9b919",
+      "portable": "ac3fd0293219d76813a8e260af71b7e567d9b919"
+    },
+    {
+      "path": "local.mjs",
+      "mode": "100644",
+      "original": "2c83f1a233a9ed9735291022b0379374b14cbda0",
+      "portable": "2c83f1a233a9ed9735291022b0379374b14cbda0"
+    },
+    {
+      "path": "package.json",
+      "mode": "100644",
+      "original": "0e1935fa37ce5d7c5bb3803a1d803d057a48c8bb",
+      "portable": "0e1935fa37ce5d7c5bb3803a1d803d057a48c8bb"
+    },
+    {
+      "path": "sourcepack.py",
+      "mode": "100644",
+      "original": "0a98afbda897b4d6ef159c38d814b5087feb97a8",
+      "portable": "0a98afbda897b4d6ef159c38d814b5087feb97a8"
+    },
+    {
+      "path": "specification/ACCEPTANCE.md",
+      "mode": "100644",
+      "original": "e92c51861952fbec6b75c416775026dde117572c",
+      "portable": "e92c51861952fbec6b75c416775026dde117572c"
+    },
+    {
+      "path": "specification/BUILD.md",
+      "mode": "100644",
+      "original": "e096ee31f3acfa409e993a69927bbb9b660a2f34",
+      "portable": "e096ee31f3acfa409e993a69927bbb9b660a2f34"
+    },
+    {
+      "path": "specification/GOVERNANCE.md",
+      "mode": "100644",
+      "original": "6cdedf04b750a70c470e99d7378b25add38a832c",
+      "portable": "6cdedf04b750a70c470e99d7378b25add38a832c"
+    },
+    {
+      "path": "specification/ONTOLOGY.md",
+      "mode": "100644",
+      "original": "8aec0b2fe2fe57237c7d29e548caec287c9e35c1",
+      "portable": "8aec0b2fe2fe57237c7d29e548caec287c9e35c1"
+    },
+    {
+      "path": "specification/PRODUCT.md",
+      "mode": "100644",
+      "original": "b1342b78c75f6bc7903df9039dc02d4842218b24",
+      "portable": "b1342b78c75f6bc7903df9039dc02d4842218b24"
+    },
+    {
+      "path": "specification/PROTOCOL.md",
+      "mode": "100644",
+      "original": "c3d947d21ada45d4e9077abac3323e773a1b396e",
+      "portable": "c3d947d21ada45d4e9077abac3323e773a1b396e"
+    },
+    {
+      "path": "specification/START_HERE.md",
+      "mode": "100644",
+      "original": "d15100fbef49cfa340b5033c4fd01c648c5739d5",
+      "portable": "d15100fbef49cfa340b5033c4fd01c648c5739d5"
+    },
+    {
+      "path": "specification/VALIDATION.txt",
+      "mode": "100644",
+      "original": "9feb14d27e901f7e173b45b432cdc1d8151a9048",
+      "portable": "9feb14d27e901f7e173b45b432cdc1d8151a9048"
+    },
+    {
+      "path": "specification/make_seed.py",
+      "mode": "100644",
+      "original": "23e1b0ff12ab81c1e895e7577c8d8f66f07280ef",
+      "portable": "23e1b0ff12ab81c1e895e7577c8d8f66f07280ef"
+    },
+    {
+      "path": "specification/pilot/README.md",
+      "mode": "100644",
+      "original": "b8d6fcd5f301eb5004772117c857e5e6f683db9d",
+      "portable": "b8d6fcd5f301eb5004772117c857e5e6f683db9d"
+    },
+    {
+      "path": "specification/pilot/experiment.py",
+      "mode": "100644",
+      "original": "95c6f964aa1ebc6a9f0d26726dbd89b6fd49defa",
+      "portable": "95c6f964aa1ebc6a9f0d26726dbd89b6fd49defa"
+    },
+    {
+      "path": "specification/pilot/requirements.txt",
+      "mode": "100644",
+      "original": "cb44ec99bc254fac9296d5dfc632e2ac5a02e166",
+      "portable": "cb44ec99bc254fac9296d5dfc632e2ac5a02e166"
+    },
+    {
+      "path": "specification/pilot/results.csv",
+      "mode": "100644",
+      "original": "0d2581e8ea0a3f63f98826c99a76498da28e0657",
+      "portable": "0d2581e8ea0a3f63f98826c99a76498da28e0657"
+    },
+    {
+      "path": "specification/schema.sql",
+      "mode": "100644",
+      "original": "eb33e10c823d6b70b8a42669c43681d1ea814507",
+      "portable": "eb33e10c823d6b70b8a42669c43681d1ea814507"
+    },
+    {
+      "path": "specification/seed.json",
+      "mode": "100644",
+      "original": "c45e4126c0787d4a9e9ad2cf4fb7e631b54b605b",
+      "portable": "c45e4126c0787d4a9e9ad2cf4fb7e631b54b605b"
+    },
+    {
+      "path": "specification/validate.py",
+      "mode": "100644",
+      "original": "a1294029363da081ef7254bfc01c766402f378de",
+      "portable": "a1294029363da081ef7254bfc01c766402f378de"
+    },
+    {
+      "path": "src/archive.js",
+      "mode": "100644",
+      "original": "ade401bcab80f54d3b2a42585ae95ca078e15830",
+      "portable": "ade401bcab80f54d3b2a42585ae95ca078e15830"
+    },
+    {
+      "path": "src/client.js",
+      "mode": "100644",
+      "original": "437515751ebe5e12c887ab74e35ec5929ab242c4",
+      "portable": "437515751ebe5e12c887ab74e35ec5929ab242c4"
+    },
+    {
+      "path": "src/domain.js",
+      "mode": "100644",
+      "original": "4510db71aee87261411e47eba8408bd843d3214e",
+      "portable": "4510db71aee87261411e47eba8408bd843d3214e"
+    },
+    {
+      "path": "src/index.html",
+      "mode": "100644",
+      "original": "3c607ce079996fd02e3b42204ccc383cbbcf5cbb",
+      "portable": "3c607ce079996fd02e3b42204ccc383cbbcf5cbb"
+    },
+    {
+      "path": "src/plate.svg",
+      "mode": "100644",
+      "original": "f3a9dc4af252e7ad520b3e38d4af079a3ca391be",
+      "portable": "f3a9dc4af252e7ad520b3e38d4af079a3ca391be"
+    },
+    {
+      "path": "src/server.js",
+      "mode": "100644",
+      "original": "ae2df74ea434d8aeac7383a654b80a4592f61f52",
+      "portable": "ae2df74ea434d8aeac7383a654b80a4592f61f52"
+    },
+    {
+      "path": "src/style.css",
+      "mode": "100644",
+      "original": "e59cd0092031423cf52a14e0490ee6d098b18ce9",
+      "portable": "e59cd0092031423cf52a14e0490ee6d098b18ce9"
+    },
+    {
+      "path": "tests/acceptance.test.mjs",
+      "mode": "100644",
+      "original": "09fe32a9a114ffb7a20ed0ce72119e8c027a6e9d",
+      "portable": "09fe32a9a114ffb7a20ed0ce72119e8c027a6e9d"
+    }
+  ]
+}

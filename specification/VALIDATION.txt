@@ -1,0 +1,2 @@
+PASS: 21 objects/revisions, 23 relations; artifact hashes; foreign keys; immutable revision update; cross-workspace relation rejected; 54 imported CSV rows and reported summaries.
+Not tested: production authorization, UI, deployment, independent reproduction, scientific novelty.
